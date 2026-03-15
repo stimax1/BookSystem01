@@ -73,7 +73,7 @@ class Program
     }
 
 //static void ShowBooksMenu(){}
-static void ShowUsersMenu(){}
+//static void ShowUsersMenu(){}
 static void ShowLoansMenu(){}
 static void ShowSearchMenu(){}
 static void ShowPersistenceMenu(){}
@@ -120,6 +120,47 @@ static void ShowBooksMenu()
             }
         }
     }
-    
-    
+
+static void ShowUsersMenu()
+    {
+        bool back = false;
+
+        while (!back)
+        {
+            Console.Clear();
+
+            Console.WriteLine("----- USUARIOS -----");
+            Console.WriteLine("1 Registrar usuario");
+            Console.WriteLine("2 Listar usuarios");
+            Console.WriteLine("3 Actualizar usuario");
+            Console.WriteLine("4 Eliminar usuario");
+            Console.WriteLine("0 Volver");
+
+            string op = Console.ReadLine();
+
+            switch (op)
+            {
+                case "1":
+                    ActionMsg("Registrando usuario...");
+                    break;
+
+                case "2":
+                    ActionMsg("Listando usuarios...");
+                    break;
+
+                case "3":
+                    ActionMsg("Actualizando usuario...");
+                    break;
+
+                case "4":
+                    ActionMsg("Eliminar usuario (validar prestamos activos)...");
+                    break;
+
+                case "0":
+                    back = true;
+                    break;
+            }
+        }
+    }    
+   
 }
