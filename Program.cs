@@ -74,7 +74,7 @@ class Program
 
 //static void ShowBooksMenu(){}
 //static void ShowUsersMenu(){}
-static void ShowLoansMenu(){}
+//static void ShowLoansMenu(){}
 static void ShowSearchMenu(){}
 static void ShowPersistenceMenu(){}
 static bool ConfirmExit(){ return true; }
@@ -162,5 +162,41 @@ static void ShowUsersMenu()
             }
         }
     }    
-   
+static void ShowLoansMenu()
+    {
+        bool back = false;
+
+        while (!back)
+        {
+            Console.Clear();
+
+            Console.WriteLine("----- PRESTAMOS -----");
+            Console.WriteLine("1 Crear prestamo");
+            Console.WriteLine("2 Listar prestamos");
+            Console.WriteLine("3 Registrar devolucion");
+            Console.WriteLine("0 Volver");
+
+            string op = Console.ReadLine();
+
+            switch (op)
+            {
+                case "1":
+                    ActionMsg("Creando prestamo...");
+                    break;
+
+                case "2":
+                    ActionMsg("Listando prestamos...");
+                    break;
+
+                case "3":
+                    ActionMsg("Registrando devolucion...");
+                    break;
+
+                case "0":
+                    back = true;
+                    break;
+            }
+        }
+    }
+
 }
