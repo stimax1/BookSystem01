@@ -76,7 +76,7 @@ class Program
 //static void ShowUsersMenu(){}
 //static void ShowLoansMenu(){}
 //static void ShowSearchMenu(){}
-static void ShowPersistenceMenu(){}
+//static void ShowPersistenceMenu(){}
 static bool ConfirmExit(){ return true; }
 
 static void ShowBooksMenu()
@@ -229,5 +229,37 @@ static void ShowSearchMenu()
             }
         }
     }
+static void ShowPersistenceMenu()
+    {
+        bool back = false;
+
+        while (!back)
+        {
+            Console.Clear();
+
+            Console.WriteLine("----- DATOS -----");
+            Console.WriteLine("1 Guardar datos");
+            Console.WriteLine("2 Cargar datos");
+            Console.WriteLine("0 Volver");
+
+            string op = Console.ReadLine();
+
+            switch (op)
+            {
+                case "1":
+                    ActionMsg("Guardando datos...");
+                    break;
+
+                case "2":
+                    ActionMsg("Cargando datos...");
+                    break;
+
+                case "0":
+                    back = true;
+                    break;
+            }
+        }
+    }
+
 
 }
