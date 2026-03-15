@@ -20,8 +20,63 @@ class Program
     }
 
     static void ShowMainMenu()
-     {
-        Console.WriteLine("Sistema Biblioteca");
+    {
+     bool exit = false;
+
+        while (!exit)
+        {
+            Console.Clear();
+
+            Console.WriteLine("===== SISTEMA BIBLIOTECA =====");
+            Console.WriteLine("1. Libros");
+            Console.WriteLine("2. Usuarios");
+            Console.WriteLine("3. Prestamos");
+            Console.WriteLine("4. Busquedas");
+            Console.WriteLine("5. Guardar / Cargar");
+            Console.WriteLine("6. Salir");
+
+            Console.Write("\nSeleccione una opcion: ");
+            string op = Console.ReadLine();
+
+            switch (op)
+            {
+                case "1":
+                    ShowBooksMenu();
+                    break;
+
+                case "2":
+                    ShowUsersMenu();
+                    break;
+
+                case "3":
+                    ShowLoansMenu();
+                    break;
+
+                case "4":
+                    ShowSearchMenu();
+                    break;
+
+                case "5":
+                    ShowPersistenceMenu();
+                    break;
+
+                case "6":
+                    exit = ConfirmExit();
+                    break;
+
+                default:
+                    Console.WriteLine("Opcion invalida.");
+                    Pause();
+                    break;
+            }
+        }
     }
+
+static void ShowBooksMenu(){}
+static void ShowUsersMenu(){}
+static void ShowLoansMenu(){}
+static void ShowSearchMenu(){}
+static void ShowPersistenceMenu(){}
+static bool ConfirmExit(){ return true; }
     
 }
