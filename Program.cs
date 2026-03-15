@@ -75,7 +75,7 @@ class Program
 //static void ShowBooksMenu(){}
 //static void ShowUsersMenu(){}
 //static void ShowLoansMenu(){}
-static void ShowSearchMenu(){}
+//static void ShowSearchMenu(){}
 static void ShowPersistenceMenu(){}
 static bool ConfirmExit(){ return true; }
 
@@ -190,6 +190,37 @@ static void ShowLoansMenu()
 
                 case "3":
                     ActionMsg("Registrando devolucion...");
+                    break;
+
+                case "0":
+                    back = true;
+                    break;
+            }
+        }
+    }
+static void ShowSearchMenu()
+    {
+        bool back = false;
+
+        while (!back)
+        {
+            Console.Clear();
+
+            Console.WriteLine("----- BUSQUEDAS -----");
+            Console.WriteLine("1 Buscar libro");
+            Console.WriteLine("2 Buscar usuario");
+            Console.WriteLine("0 Volver");
+
+            string op = Console.ReadLine();
+
+            switch (op)
+            {
+                case "1":
+                    ActionMsg("Buscando libro...");
+                    break;
+
+                case "2":
+                    ActionMsg("Buscando usuario...");
                     break;
 
                 case "0":
