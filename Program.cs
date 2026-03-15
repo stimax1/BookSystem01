@@ -72,11 +72,54 @@ class Program
         }
     }
 
-static void ShowBooksMenu(){}
+//static void ShowBooksMenu(){}
 static void ShowUsersMenu(){}
 static void ShowLoansMenu(){}
 static void ShowSearchMenu(){}
 static void ShowPersistenceMenu(){}
 static bool ConfirmExit(){ return true; }
+
+static void ShowBooksMenu()
+    {
+        bool back = false;
+
+        while (!back)
+        {
+            Console.Clear();
+
+            Console.WriteLine("----- LIBROS -----");
+            Console.WriteLine("1 Registrar libro");
+            Console.WriteLine("2 Listar libros");
+            Console.WriteLine("3 Actualizar libro");
+            Console.WriteLine("4 Eliminar libro");
+            Console.WriteLine("0 Volver");
+
+            string op = Console.ReadLine();
+
+            switch (op)
+            {
+                case "1":
+                    ActionMsg("Registrando libro...");
+                    break;
+
+                case "2":
+                    ActionMsg("Mostrando lista de libros...");
+                    break;
+
+                case "3":
+                    ActionMsg("Actualizando libro...");
+                    break;
+
+                case "4":
+                    ActionMsg("Eliminar libro (validar si esta prestado)...");
+                    break;
+
+                case "0":
+                    back = true;
+                    break;
+            }
+        }
+    }
+    
     
 }
