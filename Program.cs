@@ -77,7 +77,7 @@ class Program
 //static void ShowLoansMenu(){}
 //static void ShowSearchMenu(){}
 //static void ShowPersistenceMenu(){}
-static bool ConfirmExit(){ return true; }
+//static bool ConfirmExit(){ return true; }
 
 static void ShowBooksMenu()
     {
@@ -260,6 +260,15 @@ static void ShowPersistenceMenu()
             }
         }
     }
+static bool ConfirmExit()
+    {
+        Console.Write("¿Guardar antes de salir? (S/N): ");
+        string r = Console.ReadLine().ToUpper();
 
+        if (r == "S")
+            ActionMsg("Guardando datos...");
 
+        return true;
+    }
 }
+
