@@ -71,14 +71,7 @@ class Program
             }
         }
     }
-
-//static void ShowBooksMenu(){}
-//static void ShowUsersMenu(){}
-//static void ShowLoansMenu(){}
-//static void ShowSearchMenu(){}
-//static void ShowPersistenceMenu(){}
-//static bool ConfirmExit(){ return true; }
-
+    
 static void ShowBooksMenu()
     {
         bool back = false;
